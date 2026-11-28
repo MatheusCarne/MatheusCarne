@@ -141,11 +141,11 @@ Rating máximo: 807
 <!-- SPOTIFY:START -->
 | | Música | Artista |
 |---|---|---|
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/deb0d533e62335d14b4dbd27a0380a07.jpg" width="40" height="40" alt=""> | [Canalla](https://www.last.fm/music/Romeo+Santos/_/Canalla) | Romeo Santos |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/e4f8bd4df8aa10e453dba691c6fabb78.jpg" width="40" height="40" alt=""> | [Suzuki (from GTAVI: The Album)](https://www.last.fm/music/Fuerza+Regida/_/Suzuki+(from+GTAVI:+The+Album)) | Fuerza Regida |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/7d0982b56a5e4304eb6207d6688c917a.png" width="40" height="40" alt=""> | [EoO](https://www.last.fm/music/Bad+Bunny/_/EoO) | Bad Bunny |
-| 🎵 | [Desenfocao'](https://www.last.fm/music/Diego+Gz/_/Desenfocao%27) | Diego Gz |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/6032ee98e877476cc7c312ae6b56e5bc.jpg" width="40" height="40" alt=""> | [Nuestra Cancion](https://www.last.fm/music/Elvis+Crespo/_/Nuestra+Cancion) | Elvis Crespo |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/d022bb18a56b3ff7b36ce1c6a9addae7.jpg" width="40" height="40" alt=""> | [Blood In Your Eyes (from GTAVI: The Album)](https://www.last.fm/music/Tove+Lo/_/Blood+In+Your+Eyes+(from+GTAVI:+The+Album)) | Tove Lo |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/8f3191269c11225e7280bdd43c87f5d0.jpg" width="40" height="40" alt=""> | [Love Is A Long Road](https://www.last.fm/music/Tom+Petty/_/Love+Is+A+Long+Road) | Tom Petty |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/42dcfe1ba460b6e2648455300ab95e0b.jpg" width="40" height="40" alt=""> | [Inner Light](https://www.last.fm/music/Elderbrook/_/Inner+Light) | Elderbrook |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/804a152de4c8b964767c17099de48ed6.jpg" width="40" height="40" alt=""> | [Se Me Nota (Agarrame) - Prod by B-One](https://www.last.fm/music/Chimbala/_/Se+Me+Nota+(Agarrame)+-+Prod+by+B-One) | Chimbala |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/10fcdc86e4f6cdf235b43e713180f55c.jpg" width="40" height="40" alt=""> | [Let's Go 4](https://www.last.fm/music/DJ+GBR/_/Let%27s+Go+4) | DJ GBR |
 <!-- SPOTIFY:END -->
 
 </div>

@@ -141,11 +141,11 @@ Rating máximo: 807
 <!-- SPOTIFY:START -->
 | | Música | Artista |
 |---|---|---|
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/75f1a35ab52cb10d6fea195430addf42.jpg" width="40" height="40" alt=""> | [Sexy Magic (from GTAVI: The Album)](https://www.last.fm/music/Ca7riel+&+Paco+Amoroso/_/Sexy+Magic+(from+GTAVI:+The+Album)) | Ca7riel & Paco Amoroso |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/d022bb18a56b3ff7b36ce1c6a9addae7.jpg" width="40" height="40" alt=""> | [Blood In Your Eyes (from GTAVI: The Album)](https://www.last.fm/music/Tove+Lo/_/Blood+In+Your+Eyes+(from+GTAVI:+The+Album)) | Tove Lo |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/8f3191269c11225e7280bdd43c87f5d0.jpg" width="40" height="40" alt=""> | [Love Is A Long Road](https://www.last.fm/music/Tom+Petty/_/Love+Is+A+Long+Road) | Tom Petty |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/42dcfe1ba460b6e2648455300ab95e0b.jpg" width="40" height="40" alt=""> | [Inner Light](https://www.last.fm/music/Elderbrook/_/Inner+Light) | Elderbrook |
-| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/804a152de4c8b964767c17099de48ed6.jpg" width="40" height="40" alt=""> | [Se Me Nota (Agarrame) - Prod by B-One](https://www.last.fm/music/Chimbala/_/Se+Me+Nota+(Agarrame)+-+Prod+by+B-One) | Chimbala |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/fea6baad2831758993abfc14e067e342.jpg" width="40" height="40" alt=""> | [Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]](https://www.last.fm/music/Justice/_/Flower+In+A+Hurricane+(feat.+Tame+Impala,+SZA,+King+Gizzard+&+the+Lizard+Wizard)+%5BFrom+GTAVI:+Original+Score%5D) | Justice |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/1660d2cd91de3015537c77e1cd066062.jpg" width="40" height="40" alt=""> | [BbY WOW](https://www.last.fm/music/KAROL+G/_/BbY+WOW) | KAROL G |
+| 🎵 | [Toma Toma Toma](https://www.last.fm/music/Mc+Jhey/_/Toma+Toma+Toma) | Mc Jhey |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/8ba0779aa934bfc8a4c885862f142add.jpg" width="40" height="40" alt=""> | [Neverender](https://www.last.fm/music/Justice/_/Neverender) | Justice |
+| <img src="https://lastfm-img.freetls.fastly.net/i/u/64s/fa1dafa4ade0e004b4694999f4912d01.jpg" width="40" height="40" alt=""> | [Hot Together](https://www.last.fm/music/The+Pointer+Sisters/_/Hot+Together) | The Pointer Sisters |
 <!-- SPOTIFY:END -->
 
 </div>
